@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Canales de tv</title>
+</head>
+<body>
+	<ul>Nacionales
+		<li>Grupo Mediaset
+			<ul>
+				<li><a href="https://www.telecinco.es/" target="_blank">Tele5</a></li>
+				<li><a href="https://www.cuatro.com/" target="_blank">Cuatro</a></li>
+				<li><a href="https://www.factoriadeficcion.com/" target="_blank">FDF</a></li>
+			</ul>
+		</li>
+
+		<li>Grupo A3 Media
+			<ul>
+				<li><a href="https://www.lasexta.com/" target="_blank">
+					<img src="media/img/Lasexta.jpg" alt="Lasexta" title="la sexta"></a></li>
+				<li><a href="https://www.antena3.com/" targer="_blank">
+					<img src="media/img/Antena-3.jpg" alt="antena3" title="antena 3"></a></li>
+			</ul>
+		</li>
+	</ul>
+
+	
+	
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!--FORMULARIOS--> 
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Enlaces e imagenes</title>
+</head>
+<body>
+	<h1>enlaces e imagenes</h1>
+	<h2>imagenes</h2>
+	<img src="Media/IMG/Ferrari-Logo.jpg" alt="logo Ferrari" title="broski">
+
+	<h2>enlaces</h2>
+		<h3>enlaces relativos</h3>
+			<h4>enlace relativo con texto</h4>
+			<a href="formularios.html">hola mundo</a>
+
+
+			<h4>enlace relativo con imagenes</h4>
+			<a href="formularios.html">
+				<img src="Media/IMG/Ferrari-Logo.jpg" alt="ferrari">
+				<img src="Media/IMG/Ferrari-Logo.jpg" alt="ferrari">
+				<img src="Media/IMG/Ferrari-Logo.jpg" alt="ferrari">
+				<img src="Media/IMG/Ferrari-Logo.jpg" alt="ferrari">
+				<img src="Media/IMG/Ferrari-Logo.jpg" alt="ferrari">
+				
+			</a>
+
+
+		<h3>enlaces absolutos</h3>
+			<h4>enlace absoluto con texto</h4>
+			<a href="https://www.astonmartin.com/en" target="_blank" title="astonmartin.es, abrir en pestaña nueva">Aston Martin</a>
+
+			<h4>enlace absoluto con imagen</h4>
+			<a href="https://www.ferrari.com/es-ES" target="_blank" title="astonmartin.es, abrir en pestaña nueva"> <img src="Media/IMG/Ferrari-Logo.jpg"> </a>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+<!-- FORMULARIOS ANTES -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formularios</title>
+</head>
+<body>
+	<h1>FORMULARIOS</h1>
+		<h2>Eviando por el método POST</h2>
+<form name="Formulario 1" action="Archivo_inexistente.php" method="post" enctype="application/x-www-form-urlencoded">
+	<label> Usuario: </label>
+		<input type="email" name="mail" maxlength="40" required>
+		<br> <!--no utilizar el BBRRRRRR BRRRR PATAPIM TRALALERO TRALALA BALERINA CAPUCHIBA LIRILI LARILA BRRR BRRR PATAPIM ORCALERO ORCALA-->
+		<label>contraseña</label>
+		<input type="password" name="pass" minlength="8" maxlength="40" pattern="_" required>
+
+		<div>
+			<input type="submit" name="enviar" value="Enviar">
+			<input type="reset" value="Borrar">
+		</div>
+</form>
+
+<h2>Enviando por el método GET</h2>
+	<form name="Formulario 2" method="get" action="Archivo_inexistente.php" enctype="application/x-www-form-urlencoded">
+		<label>nombre: </label><br>
+		<input type="text" name="nombre: " required autofocus> <br><br>
+
+		<label>Calificación: </label>
+		<input type="number" name="nota" min="0" max="10" step="0.1" required>
+			
+		<label>Cursos: </label>	<br>
+		<select name="curso">
+			<option value="" required>seleccione un curso</option>
+			<option value="DAM">DAM</option>
+			<option value="DAW">DAW</option>
+			<option value="ASIR">ASIR</option>
+		</select>
+			<br><br>
+
+			<label>fecha de nacimiento</label><br><br>
+
+			<input type="date" name="fecha"><br><br>
+
+			<label>Mensaje: </label><br>
+			<textarea maxlength="200" name="mensaje" value="Escriba su mensaje"></textarea><br><br>
+
+			<label>DNI</label><br>
+			<input type="text" name="DNI" minlength="9" maxlength="9" placeholder="Ejemplo: 00000000A" pattern="[0-9]{8}[A-Z]{1}" title="formato: 8 numeros y una letra mayuscula" required>
+
+			<label>Elija navegador</label><br>
+			<input list="navegador" name="navegador_elegido">
+			<datalist>
+				<option value="chrome">Chrome</option>
+				<option value="brave">Brave</option>
+				<option value="edge">Edge</option>
+			</datalist>
+
+
+
+
+
+
+
+		<div>
+			<input type="submit" name="enviar" value="Enviar">
+			<input type="reset" value="Borrar">
+		</div>
+
+	</form>
+</body>
+</html>
+
+
+
+<!-- PARA LA CASA XDXDXXD: https://pastebin.com/33Fpe7gP -->
